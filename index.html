@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"content="width=device-width, initial-scale=1.0">
+    <title>Student Manager</title>
+</head>    
+
+
+<body style="font-family: sans-serif; max-width: 800px; margin: 20px auto; padding: 0 15px;">
+    <h1>Student Manager Application</h1>
+
+    <section>
+            <h2>Add Student</h2>
+            <form id="add-student-form">
+                <div>
+                    <label for="student-id">ID:</label>
+                    <input type="number" id="student-id" required>
+                </div>
+                <div>
+                    <label for="student-name">Name:</label>
+                    <input type="text" id="student-name" required>
+                </div>
+                <div>
+                    <label for="student-marks">Marks ( separated by commas ):</label>
+                    <input type="text" id="student-marks" placeholder="e.g. 20, 40, 60, 84" required>
+                </div>
+                <button type="submit">Add student</button>
+            </form>
+    </section>
+
+    
+    <section>
+            <h2>Update Student Marks | Delete Students</h2>
+
+            <form id="update-marks-form">
+                <h3>Update Marks</h3>
+                    <input type="number" id="update-id" placeholder="Student ID" required>
+                    <input type="text" id="update-marks" placeholder=" updated marks e.g. 90, 75, 60, 84" required>
+                    <button type="submit">Update</button>
+            </form>
+
+            <form id="remove-student-form">
+            <h3>Delete Student</h3>
+            <input type="number" id="remove-id" placeholder="Student ID" required>
+            <button type="submit">Delete</button>
+            </form>
+    </section>
+
+
+    <section>
+        <h2>Class Statistics</h2>
+        <p><strong>Class Average:</strong> <span id="class-average">N/A</span></p>
+        <p><strong>Top Student:</strong> <span id="top-student">N/A</span></p>
+    </section>
+
+    <section>
+        <h2>Student Records</h2>
+        <table border="1" cellpadding="8">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Marks</th>
+                    <th>Average</th>
+                </tr>
+            </thead>
+            <tbody id="student-table-body">
+            <!-- JS dynamic rows injected here -->
+            </tbody>
+        </table>
+    </section>
+    <script src="studentManager.js"></script>
+</body>
+</html>
